@@ -3,6 +3,9 @@
 *.log
 *.pot
 *.pyc
+*.pem
+*kubeconfig
+*.tar
 __pycache__/
 local_settings.py
 db.sqlite3

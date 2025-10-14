@@ -71,5 +71,5 @@ urlpatterns = [
 
     path('api/token/refresh/', TokenRefreshView.as_view(), name='token_refresh'), # refresh 토큰 url 추가
 
-
+    path('rankings/', include('Ranking.urls')),
 ]

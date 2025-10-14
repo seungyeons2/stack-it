@@ -76,7 +76,8 @@ INSTALLED_APPS = [
     'ai_chatbot',
     'watchlist',
     'notification',
-    'push_tokens'
+    'push_tokens',
+    'Ranking',
     # 'corsheaders',
 ]+ THIRD_PARTIES
 
